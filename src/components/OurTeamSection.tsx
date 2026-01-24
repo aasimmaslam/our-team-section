@@ -198,7 +198,7 @@ const OurTeamSection = () => {
                                 return (
                                     <div
                                         key={member.id}
-                                        className="absolute rounded-full overflow-hidden shadow-2xl cursor-pointer transition-all duration-1000 ease-in-out"
+                                        className="absolute rounded-full overflow-hidden shadow-2xl  transition-all duration-1000 ease-in-out"
                                         style={{
                                             left: `${pos.x}%`,
                                             top: `${pos.y}%`,
@@ -208,7 +208,7 @@ const OurTeamSection = () => {
                                             zIndex: pos.zIndex,
                                             opacity: isActive ? 1 : 0.85
                                         }}
-                                        onClick={() => setActiveIndex(index)}
+                                        // onClick={() => setActiveIndex(index)}
                                     >
                                         <img
                                             src={member.img}
